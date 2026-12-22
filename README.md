@@ -1,6 +1,6 @@
 # Fitz Charles — Portfolio
 
-[GitHub profile](https://github.com/fitzc37) · [Previously published portfolio](https://fitzc37.github.io/fitzc37/)
+[GitHub profile](https://github.com/fitzc37) · [Live portfolio](https://fitz-charles-portfolio.netlify.app/)
 
 A responsive, static portfolio built with semantic HTML and CSS. The page uses local illustrations, system fonts and native disclosure controls. There is no runtime JavaScript or build step.
 
@@ -24,6 +24,10 @@ Open `http://localhost:8000/` in a browser.
 
 The current study status and featured projects are based on the public [GitHub profile](https://github.com/fitzc37). Update the status and project descriptions when they change. The project interface illustrations use sample content.
 
+## Deploy with Netlify
+
+Netlify is connected to the `main` branch. The `netlify.toml` file checks the site and prepares the `dist` directory. Netlify publishes the site after each successful push to `main`. Pull request deploy previews are available through the connected GitHub project.
+
 ## Deploy with GitHub Pages
 
 The `main` branch uses the GitHub Actions workflow in `.github/workflows/pages.yml`.
@@ -35,7 +39,7 @@ The `main` branch uses the GitHub Actions workflow in `.github/workflows/pages.y
 
 The workflow runs the portfolio checks on pull requests and pushes to `main`. Successful pushes to `main` publish the static site automatically. Pull requests run checks without deploying. If a check fails, fix the reported issue and push again.
 
-The expected project URL is `https://fitzc37.github.io/Fitz-Charles-Software-Engineer/`. The sharing metadata in `index.html` uses this URL. Update the metadata if you later configure a custom domain or rename the repository.
+The live portfolio is `https://fitz-charles-portfolio.netlify.app/`. The sharing metadata in `index.html` points to Netlify. GitHub Pages also publishes at `https://fitzc37.github.io/Fitz-Charles-Software-Engineer/`. Update the canonical and sharing metadata if you change your primary domain.
 
 The small `sw.js` file retires the service worker from the original site for returning visitors. New visits do not register a worker.
 

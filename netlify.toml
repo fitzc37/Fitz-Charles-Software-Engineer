@@ -1,0 +1,8 @@
+[build]
+  command = "python3 tests/check_portfolio.py && mkdir -p dist && cp index.html sw.js dist/ && mkdir -p dist/assets && cp -R assets/. dist/assets/"
+  publish = "dist"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
