@@ -24,11 +24,18 @@ Open `http://localhost:8000/` in a browser.
 
 The current study status and featured projects are based on the public [GitHub profile](https://github.com/fitzc37). Update the status and project descriptions when they change. The project interface illustrations use sample content.
 
-## Publish
+## Deploy with GitHub Pages
 
-Deploy the project directory to a static host such as GitHub Pages or Netlify. Relative asset paths support repository subdirectories.
+The `main` branch uses the GitHub Actions workflow in `.github/workflows/pages.yml`.
 
-Before publishing, set `og:url` and the absolute Open Graph and Twitter image URLs in `index.html` to the actual deployment URL. The current metadata uses the domain from the original portfolio. Confirm the domain and contact details.
+1. In the repository on GitHub, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**.
+2. Commit and push your changes to `main`.
+3. Open the **Actions** tab to watch **Check and deploy portfolio**.
+4. When the deployment succeeds, open the URL shown in the deployment summary.
+
+The workflow runs the portfolio checks on pull requests and pushes to `main`. Successful pushes to `main` publish the static site automatically. Pull requests run checks without deploying. If a check fails, fix the reported issue and push again.
+
+The expected project URL is `https://fitzc37.github.io/Fitz-Charles-Software-Engineer/`. The sharing metadata in `index.html` uses this URL. Update the metadata if you later configure a custom domain or rename the repository.
 
 The small `sw.js` file retires the service worker from the original site for returning visitors. New visits do not register a worker.
 
