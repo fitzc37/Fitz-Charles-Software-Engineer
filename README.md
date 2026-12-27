@@ -4,6 +4,12 @@
 
 A responsive, static portfolio built with semantic HTML and CSS. The page uses local illustrations, system fonts and native disclosure controls. There is no runtime JavaScript or build step.
 
+## Featured work
+
+The portfolio now leads with Rate My Lecturers, a live, semester-aware student feedback product built for the USIU-Africa community. It demonstrates end-to-end product work across the student experience, a Supabase-backed data model, a deployable Next.js app, PWA installation, and a separate private analytics dashboard.
+
+[**Open the live app**](https://usiu-lecturer-ratings.netlify.app/) · [**See the project preview**](assets/img/rml-project-preview.png) · [**Read the project brief**](https://github.com/fitzc37/Rate-My-Lecturer-USIU/blob/main/docs/scale-and-revenue-readiness.md)
+
 ## Preview locally
 
 From the project directory, run
