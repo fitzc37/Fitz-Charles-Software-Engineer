@@ -24,6 +24,10 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outli
 .wrap { width: min(1160px, calc(100% - 64px)); margin-inline: auto; }
 .skip-link { position: absolute; left: 12px; top: -80px; z-index: 5; padding: 10px; background: white; color: var(--ink); }
 .skip-link:focus { top: 12px; }
+.whatsapp-float { position: fixed; right: max(18px, calc((100vw - 1160px) / 2)); bottom: calc(76px + env(safe-area-inset-bottom, 0px)); z-index: 30; display: inline-flex; min-height: 52px; align-items: center; justify-content: center; gap: 10px; padding: 0 18px; border: 1px solid #248b54; border-radius: 999px; color: white; background: #258d55; box-shadow: 0 8px 24px rgb(25 77 47 / 24%); font-size: .92rem; font-weight: 700; text-decoration: none; transition: transform .2s ease, background-color .2s ease, box-shadow .2s ease; }
+.whatsapp-float svg { width: 23px; height: 23px; flex: 0 0 23px; }
+.whatsapp-float:hover { color: white; background: #1e7848; box-shadow: 0 11px 28px rgb(25 77 47 / 30%); transform: translateY(-2px); }
+.whatsapp-float:focus-visible { outline-color: var(--forest); outline-offset: 4px; }
 .site-header { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--paper) 94%, transparent); border-bottom: 1px solid var(--line); transition: transform .32s cubic-bezier(.2,.7,.2,1), box-shadow .25s ease, background-color .25s ease; }
 .site-header.is-scrolled { background: var(--paper); box-shadow: 0 8px 24px rgb(36 40 35 / 8%); }
 .site-header.is-hidden { transform: translateY(-105%); }
@@ -146,7 +150,8 @@ h2 { font-size: clamp(2.7rem, 5.5vw, 4.7rem); letter-spacing: -.045em; margin-to
 @media (max-width: 370px) {
   .site-nav a { font-size: .88rem; }
   .contact address a { flex-wrap: wrap; }
+  .whatsapp-float { right: 14px; bottom: calc(70px + env(safe-area-inset-bottom, 0px)); min-height: 48px; padding-inline: 14px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .site-header, .nav-toggle, .nav-toggle span, .site-nav, .nav-contact, .project-card, .project-preview img { transition-duration: .01ms; }
+  .site-header, .nav-toggle, .nav-toggle span, .site-nav, .nav-contact, .project-card, .project-preview img, .whatsapp-float { transition-duration: .01ms; }
 }
