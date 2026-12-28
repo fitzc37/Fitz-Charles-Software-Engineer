@@ -23,8 +23,10 @@ class Page(HTMLParser):
         for key in ("href", "src"):
             if key in attrs:
                 self.links.append(attrs[key])
-        if tag in ("script", "iframe"):
-            self.errors.append(f"Unexpected runtime element: {tag}")
+        if tag == "iframe":
+            self.errors.append("Unexpected runtime element: iframe")
+        if tag == "script" and (attrs.get("src") != "assets/js/navigation.js?v=1" or "defer" not in attrs):
+            self.errors.append("Only the deferred local navigation script is allowed")
         if tag == "img" and "alt" not in attrs:
             self.errors.append("Image missing alt text")
 
@@ -43,6 +45,8 @@ def main():
     image = (ROOT / "assets/social-card.png").read_bytes()
     if image[:8] != b"\x89PNG\r\n\x1a\n" or struct.unpack(">II", image[16:24]) != (1200, 630):
         page.errors.append("Social card must be a 1200x630 PNG")
+    if not (ROOT / "assets/js/navigation.js").is_file():
+        page.errors.append("Missing local navigation script")
     if page.errors:
         raise SystemExit("\n".join(page.errors))
     print("Portfolio checks passed.")

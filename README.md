@@ -2,7 +2,7 @@
 
 [GitHub profile](https://github.com/fitzc37) · [Live portfolio](https://fitz-charles-portfolio.netlify.app/)
 
-A responsive, static portfolio built with semantic HTML and CSS. The page uses local illustrations, system fonts and native disclosure controls. There is no runtime JavaScript or build step.
+A responsive portfolio built with semantic HTML, CSS and a small local script for the scroll-aware navigation. The page uses local images and system fonts, with no build step or third-party runtime dependencies.
 
 ## Featured work
 
@@ -24,6 +24,7 @@ Open `http://localhost:8000/` in a browser.
 
 - `index.html` contains the introduction, featured work, technical focus, background and contact links.
 - `assets/css/styles.css` contains the visual system and responsive layout.
+- `assets/js/navigation.js` handles the responsive menu, scroll-aware header and active section link.
 - `assets/topology.svg` is the original wireframe illustration. Regenerate it with `python scripts/generate-topology.py`.
 - `assets/mark.svg` is the browser icon.
 - `assets/social-card.png` is the 1200 × 630 social preview. Regenerate it on Windows with `./scripts/generate-social-card.ps1`.
@@ -55,4 +56,4 @@ The small `sw.js` file retires the service worker from the original site for ret
 python tests/check_portfolio.py
 ```
 
-The checks cover local files, fragment links, duplicate IDs, social image dimensions and the absence of runtime scripts. External destinations and mail delivery require separate verification.
+The checks cover local files, fragment links, duplicate IDs, social image dimensions and the permitted local navigation script. External destinations and mail delivery require separate verification.

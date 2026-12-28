@@ -18,14 +18,18 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://fitz-charles-portfolio.netlify.app/assets/social-card.png">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/styles.css?v=6">
+  <link rel="stylesheet" href="assets/css/styles.css?v=7">
+  <script defer src="assets/js/navigation.js?v=1"></script>
 </head> 
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="identity" href="#top" aria-label="Fitz Charles, home"><span class="mark" aria-hidden="true">FC<span>.</span></span><span>Fitz Charles</span></a>
-      <nav aria-label="Main navigation">
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-controls="site-nav" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation" inert>
         <a href="#work">Work</a>
         <a href="#about">About</a>
         <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
