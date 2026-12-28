@@ -25,7 +25,7 @@ class Page(HTMLParser):
                 self.links.append(attrs[key])
         if tag == "iframe":
             self.errors.append("Unexpected runtime element: iframe")
-        if tag == "script" and (attrs.get("src") != "assets/js/navigation.js?v=1" or "defer" not in attrs):
+        if tag == "script" and (attrs.get("src") != "assets/js/navigation.js?v=2" or "defer" not in attrs):
             self.errors.append("Only the deferred local navigation script is allowed")
         if tag == "img" and "alt" not in attrs:
             self.errors.append("Image missing alt text")

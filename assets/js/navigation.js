@@ -66,5 +66,18 @@
       }
     }, { rootMargin: '-18% 0px -62% 0px', threshold: [0, .15, .4, .7] });
     sections.forEach(section => observer.observe(section));
+
+    const revealItems = document.querySelectorAll('.reveal');
+    if (revealItems.length && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('has-scroll-reveal');
+      const revealObserver = new IntersectionObserver(entries => {
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue;
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
+      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+      revealItems.forEach(item => revealObserver.observe(item));
+    }
   }
 })();

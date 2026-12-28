@@ -24,7 +24,7 @@ Open `http://localhost:8000/` in a browser.
 
 - `index.html` contains the introduction, featured work, technical focus, background and contact links.
 - `assets/css/styles.css` contains the visual system and responsive layout.
-- `assets/js/navigation.js` handles the responsive menu, scroll-aware header and active section link.
+- `assets/js/navigation.js` handles the responsive menu, scroll-aware header, active section link and project reveal animations.
 - `assets/topology.svg` is the original wireframe illustration. Regenerate it with `python scripts/generate-topology.py`.
 - `assets/mark.svg` is the browser icon.
 - `assets/social-card.png` is the 1200 × 630 social preview. Regenerate it on Windows with `./scripts/generate-social-card.ps1`.
