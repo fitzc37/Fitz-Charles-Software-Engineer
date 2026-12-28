@@ -26,7 +26,7 @@ Open `http://localhost:8000/` in a browser.
 - `assets/css/styles.css` contains the visual system and responsive layout.
 - `assets/js/navigation.js` handles the responsive menu, scroll-aware header, active section link and project reveal animations.
 - `assets/topology.svg` is the original wireframe illustration. Regenerate it with `python scripts/generate-topology.py`.
-- `assets/mark.svg` is the browser icon.
+- `assets/brand/fc-logo.svg` is the FC brand logo source. The favicon and Apple touch icon are in `assets/`.
 - `assets/social-card.png` is the 1200 × 630 social preview. Regenerate it on Windows with `./scripts/generate-social-card.ps1`.
 
 The current study status and featured projects are based on the public [GitHub profile](https://github.com/fitzc37). Update the status and project descriptions when they change. The project interface illustrations use sample content.

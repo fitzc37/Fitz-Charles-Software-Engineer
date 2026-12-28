@@ -40,8 +40,10 @@ def main():
             continue
         if not parts.path and parts.fragment and parts.fragment not in page.ids:
             page.errors.append(f"Missing anchor: {link}")
-        if parts.path and not (ROOT / unquote(parts.path)).is_file():
-            page.errors.append(f"Missing file: {link}")
+        if parts.path:
+            target = ROOT / "index.html" if parts.path == "/" else ROOT / unquote(parts.path.lstrip("/"))
+            if not target.is_file():
+                page.errors.append(f"Missing file: {link}")
     image = (ROOT / "assets/social-card.png").read_bytes()
     if image[:8] != b"\x89PNG\r\n\x1a\n" or struct.unpack(">II", image[16:24]) != (1200, 630):
         page.errors.append("Social card must be a 1200x630 PNG")
