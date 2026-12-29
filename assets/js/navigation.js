@@ -2,6 +2,7 @@
   const header = document.querySelector('.site-header');
   const toggle = document.querySelector('.nav-toggle');
   const nav = document.querySelector('#site-nav');
+  const backTop = document.querySelector('.back-top');
   if (!header || !toggle || !nav) return;
 
   const mobile = window.matchMedia('(max-width: 620px)');
@@ -40,6 +41,7 @@
     const y = Math.max(0, window.scrollY);
     const delta = y - previousY;
     header.classList.toggle('is-scrolled', y > 24);
+    if (backTop) backTop.classList.toggle('is-visible', y > 140);
     if (toggle.getAttribute('aria-expanded') !== 'true') {
       if (y < 80 || delta < -5) header.classList.remove('is-hidden');
       else if (y > 120 && delta > 5) header.classList.add('is-hidden');
