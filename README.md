@@ -8,7 +8,7 @@ A responsive portfolio built with semantic HTML, CSS and a small local script fo
 
 The portfolio now leads with Rate My Lecturers, a live, semester-aware student feedback product built for the USIU-Africa community. It demonstrates end-to-end product work across the student experience, a Supabase-backed data model, a deployable Next.js app, PWA installation, and a separate private analytics dashboard.
 
-[**Open the live app**](https://usiu-lecturer-ratings.netlify.app/) · [**See the project preview**](assets/img/rml-project-preview.png) · [**Read the project brief**](https://github.com/fitzc37/Rate-My-Lecturer-USIU/blob/main/docs/scale-and-revenue-readiness.md)
+[**Open the live app**](https://usiu-lecturer-ratings.netlify.app/) · [**See the project preview**](assets/img/rml-project-preview.webp) · [**Read the project brief**](https://github.com/fitzc37/Rate-My-Lecturer-USIU/blob/main/docs/scale-and-revenue-readiness.md)
 
 ## Preview locally
 
@@ -25,6 +25,7 @@ Open `http://localhost:8000/` in a browser.
 - `index.html` contains the introduction, featured work, technical focus, background and contact links.
 - `assets/css/styles.css` contains the visual system and responsive layout.
 - `assets/js/navigation.js` handles the responsive menu, scroll-aware header, active section link and project reveal animations.
+- `assets/img/` contains optimized WebP images; the portrait loads eagerly and project previews load as they approach the viewport.
 - `assets/topology.svg` is the original wireframe illustration. Regenerate it with `python scripts/generate-topology.py`.
 - `assets/brand/fc-logo.svg` is the FC brand logo source. The favicon and Apple touch icon are in `assets/`.
 - `assets/social-card.png` is the 1200 × 630 social preview. Regenerate it on Windows with `./scripts/generate-social-card.ps1`.
