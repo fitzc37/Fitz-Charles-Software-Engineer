@@ -10,6 +10,10 @@ The portfolio now leads with Rate My Lecturers, a live, semester-aware student f
 
 [**Open the live app**](https://usiu-lecturer-ratings.netlify.app/) · [**See the project preview**](assets/img/rml-project-preview.webp) · [**Read the project brief**](https://github.com/fitzc37/Rate-My-Lecturer-USIU/blob/main/docs/scale-and-revenue-readiness.md)
 
+The portfolio also presents **Hawky Link Estate**, a mobile-first website concept for a planned family estate in Homa Bay. The case study covers its home galleries, Phase 1 plan, responsive layout, and image-loading work. The project repository remains private.
+
+[**View the case study**](https://fitz-charles-portfolio.netlify.app/hawky-link.html) · [**Open the repository**](https://github.com/fitzc37/Hawky-Link)
+
 ## Preview locally
 
 From the project directory, run
@@ -23,6 +27,7 @@ Open `http://localhost:8000/` in a browser.
 ## Edit content
 
 - `index.html` contains the introduction, featured work, technical focus, background and contact links.
+- `hawky-link.html` is the responsive case study for the Hawky Link Estate website concept.
 - `assets/css/styles.css` contains the visual system and responsive layout.
 - `assets/js/navigation.js` handles the responsive menu, scroll-aware header, active section link and project reveal animations.
 - `assets/img/` contains optimized WebP images; the portrait loads eagerly and project previews load as they approach the viewport.
